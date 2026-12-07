@@ -1,0 +1,5 @@
+# Core application and frontend
+/src/app.py @RiccardoBifulco
+/src/backend/database.py @RiccardoBifulco
+/src/backend/routers/auth.py @RiccardoBifulco
+/src/static/ @RiccardoBifulco
